@@ -1,0 +1,5 @@
+{
+  "name": "Netflux",
+  "description": "A premium Netflix-inspired streaming interface featuring a dark theme, smooth animations, and a responsive design. Built with React, TypeScript, and Tailwind CSS.",
+  "requestFramePermissions": []
+}
